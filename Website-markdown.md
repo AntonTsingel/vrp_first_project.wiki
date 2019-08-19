@@ -78,9 +78,9 @@
       * .section__col.flex__item.grid-9-12
          * .flex__container.row
            * .flex__item
-             * .cart-widget.cart-widget_header
+             * .cart.cart-product-title
            * .flex__item
-             * .search-widget.search-widget_header
+             * .cart.cart-product
       * .section__col.flex__item.grid-3-12
         * .banner.banner_site-advertisment
      
