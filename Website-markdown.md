@@ -23,7 +23,7 @@
 
 
 ### logo_header
-* logo_header_
+* logo_header_img
 
 ### cart-widget_header
 * . cart-widget__link
