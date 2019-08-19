@@ -27,8 +27,8 @@
 
 ### cart-widget_header
 * . cart-widget__link
-  *.cart-widget__view
-  *.cart-widget__order
+  * .cart-widget__view
+  * .cart-widget__order
   
 
 ### search-widget_header
