@@ -69,12 +69,7 @@
           * a.link.link_nav-site-navigation
 
 #### banner_site-navigation
-* .banner_site
-  * .list.list_nav-header
-    * ul.list__list
-      * ul.list__item
-        * li.item.item_banner-site-navigation
-        * a.link.link_banner-site-navigation
+* .banner_site_img
 
 ### section_most-popular-product
 * .section.section_most-popular-product
