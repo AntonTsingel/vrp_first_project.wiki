@@ -26,24 +26,24 @@
 * logo_header_img
 
 ### cart-widget_header
-* . cart-widget__link
-  * .cart-widget__view
-  * .cart-widget__order
-  
+* .list.list_cart-widget
+    * ul.list__list
+      * ul.list__item
+        * li.item.item_cart-widget
+          * a.link.link_cart-widget
+
 
 ### search-widget_header
 * . search-widget_input
 * . search-widget_btn
 
 ### nav_header:
-* .nav
+* .nav_header
   * .list.list_nav-header
     * ul.list__list
       * ul.list__item
         * li.item.item_nav-header
-        * a.link.link_nav-header
-
-
+          * a.link.link_nav-header
 
 # main
 * .main
@@ -66,7 +66,7 @@
     * ul.list__list
       * ul.list__item
         * li.item.item_nav-site-navigation
-        * a.link.link_nav-site-navigation
+          * a.link.link_nav-site-navigation
 
 #### banner_site-navigation
 * .banner_site
