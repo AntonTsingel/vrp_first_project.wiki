@@ -11,14 +11,14 @@
 ## Classes
 
 ### header
--header
--header__logo
--header__search-form
--header__search-form__input
--header__search-form__button
--header__nav
--header__link
--header__link_last
+- header
+- header__logo
+- header__search-form
+- header__search-form__input
+- header__search-form__button
+- header__nav
+- header__link
+-  header__link_last
 
 ### slider
 - slider
