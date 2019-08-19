@@ -2,62 +2,104 @@
 
 ![Разметка макета](https://i.ibb.co/xJ45wYg/QYoQ3.png "Подсказка")
 
-## Components
 - header
-- slider
-- menu
-- content
 - main
-- advertising
 - footer
 
-## Classes
+# header
+* .header
+  * .flex.flex_header
+    * .flex__container
+      * .flex__item.grid-2-12
+        * .logo.logo_header
+      * .flex__item.grid-10-12.flex
+        * .flex__container.row
+          * .flex__item
+            * .cart-widget.cart-widget_header
+          * .flex__item
+            * .search-widget.search-widget_header
+          * .flex__item
+            * .nav.nav_header
 
-### header
-- header
-- header__logo
-- header__search-form
-- header__search-form__input
-- header__search-form__button
-- header__nav
-- header__link
--  header__link_last
 
-### slider
-- slider
-- slider__content
-- slider__left-button
-- slider__right-button
+### logo_header
+* .header.logo_header
 
-### menu
-- menu
-- menu__nav
-- menu__content
-- menu__list
+### cart-widget_header
+* . cart-widget__link
+  *.cart-widget__view
+  *.cart-widget__order
+  
 
-### main 
-- main
-- main__title
-- main__card
-- main__card_title
-- main__card_img
-- main__card_info
-- main__card_btn
+### search-widget_header
+* . search-widget_input
+* . search-widget_btn
 
-### advertising
-- advertising
-- advertising__title
-- advertising__img
-- advertising__info
-- advertising__info_price
+### nav_header:
+* .nav
+  * .list.list_nav-header
+    * ul.list__list
+      * ul.list__item
+        * li.item.item_nav-header
+        * a.link.link_nav-header
 
-### footer
-- footer
-- footer__layout
-- footer__info
-- footer__socials
-- footer__socials_fb
-- footer__socials_vk
-- footer__socials_tw
+
+
+# main
+* .main
+  * .section.section_site-navigation
+  * .section.section_most-popular-product
+
+
+### site-navigation
+* .section.section_site-navigation
+  * .section__container
+    * .section__row.flex
+      * .section__col.flex__item.grid-3-12
+        * .nav.nav_site-navigation
+      * .section__col.flex__item.grid-9-12
+        * .banner.banner_site-navigation
+
+#### nav_site-navigation
+* .nav_site
+  * .list.list_nav-header
+    * ul.list__list
+      * ul.list__item
+        * li.item.item_nav-site-navigation
+        * a.link.link_nav-site-navigation
+
+#### banner_site-navigation
+...
+
+### section_most-popular-product
+* .section.section_most-popular-product
+
+
+# footer
+* .footer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
