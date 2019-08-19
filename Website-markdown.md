@@ -73,7 +73,17 @@
 
 ### section_most-popular-product
 * .section.section_most-popular-product
-
+  * .section__container
+    * .section__row.flex
+      * .section__col.flex__item.grid-9-12
+         * .flex__container.row
+           * .flex__item
+             * .cart-widget.cart-widget_header
+           * .flex__item
+             * .search-widget.search-widget_header
+      * .section__col.flex__item.grid-3-12
+        * .banner.banner_site-advertisment
+     
 
 # footer
 * .footer
