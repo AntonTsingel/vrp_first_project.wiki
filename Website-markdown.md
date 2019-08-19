@@ -1,5 +1,3 @@
-# Website markdown
-
 ## Components
 - header
 - slider
@@ -10,9 +8,9 @@
 - footer
 
 
-##Classes
+## Classes
 
-###header
+### header
 -header
 -header__logo
 -header__search-form
@@ -22,19 +20,19 @@
 -header__link
 -header__link_last
 
-###slider
+### slider
 - slider
 - slider__content
 - slider__left-button
 - slider__right-button
 
-###menu
+### menu
 - menu
 - menu__nav
 - menu__content
 - menu__list
 
-##main 
+### main 
 - main
 - main__title
 - main__card
@@ -43,14 +41,14 @@
 - main__card_info
 - main__card_btn
 
-##advertising
+### advertising
 - advertising
 - advertising__title
 - advertising__img
 - advertising__info
 - advertising__info_price
 
-##footer
+### footer
 - footer
 - footer__layout
 - footer__info
