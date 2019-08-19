@@ -1,3 +1,7 @@
+## Site layout
+
+![Разметка макета](https://i.ibb.co/xJ45wYg/QYoQ3.png "Подсказка")
+
 ## Components
 - header
 - slider
@@ -6,7 +10,6 @@
 - main
 - advertising
 - footer
-
 
 ## Classes
 
